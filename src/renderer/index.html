@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self';" />
+  <title>DiskLens</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="titlebar">
+    <div class="brand">
+      <div class="brand-icon">DL</div>
+      <span class="brand-name">DiskLens</span>
+      <span class="brand-sub">Folder Size Analyzer</span>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="stats-grid">
+      <div class="stat-card"><span>Total Size</span><strong class="amber" id="statSize">—</strong></div>
+      <div class="stat-card"><span>Folders</span><strong class="blue" id="statFolders">—</strong></div>
+      <div class="stat-card"><span>Files</span><strong class="green" id="statFiles">—</strong></div>
+      <div class="stat-card"><span>Top Extension</span><strong id="statExt">—</strong></div>
+    </section>
+
+    <section class="toolbar">
+      <div class="path-pill" id="pathDisplay">Select a folder…</div>
+      <button class="btn btn-ghost" id="upBtn" disabled>↑ Parent</button>
+      <button class="btn btn-primary" id="pickBtn">Scan Folder</button>
+      <button class="btn btn-ghost" id="refreshBtn">Rescan</button>
+    </section>
+
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-tab="folders">Folders</button>
+      <button class="tab" data-tab="files">Largest Files</button>
+      <button class="tab" data-tab="exts">File Types</button>
+    </div>
+
+    <div id="statusBar" class="status-bar">Ready</div>
+    <div id="listArea" class="list"></div>
+  </main>
+
+  <div class="toast-stack" id="toastStack"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "disklens",
+  "version": "1.0.0",
+  "description": "Fast dark Fluent Windows disk and folder-size analyzer with visual bar charts and extension breakdown",
+  "main": "src/main/main.js",
+  "scripts": { "start": "electron ." },
+  "keywords": ["disk-usage", "storage", "analyzer", "windows", "electron"],
+  "license": "MIT",
+  "devDependencies": { "electron": "^35.0.0" }
+}
